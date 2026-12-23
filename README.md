@@ -103,3 +103,24 @@ The parser never guesses silently; it reports ambiguity. Errors go to stderr and
 - https://raw.githubusercontent.com/gomyx/tucow/main/docs/b21_41.md
 - https://raw.githubusercontent.com/gomyx/covog/main/USAGE.md
 - https://raw.githubusercontent.com/gomyx/tucow/main/DESIGN.md
+
+## Docs files
+
+- https://raw.githubusercontent.com/gomyx/covog/main/docs/fomat.md
+- https://raw.githubusercontent.com/gomyx/cucim/main/docs/lazut.md
+- https://raw.githubusercontent.com/gomyx/cucim/main/docs/semup.md
+- https://raw.githubusercontent.com/gomyx/mibos/main/docs/mapud.md
+- https://raw.githubusercontent.com/gomyx/mibos/main/docs/gukof.md
+- https://raw.githubusercontent.com/gomyx/muzez/main/docs/lovik.md
+- https://raw.githubusercontent.com/gomyx/muzez/main/docs/tibaf.md
+- https://raw.githubusercontent.com/gomyx/qifub/main/docs/gigup.md
+- https://raw.githubusercontent.com/gomyx/ropar/main/docs/zefev.md
+- https://raw.githubusercontent.com/gomyx/ropar/main/docs/vitos.md
+- https://raw.githubusercontent.com/gomyx/terib/main/docs/numax.md
+- https://raw.githubusercontent.com/gomyx/terib/main/docs/suder.md
+- https://raw.githubusercontent.com/gomyx/tucow/main/docs/rogix.md
+- https://raw.githubusercontent.com/gomyx/tucow/main/docs/nusip.md
+- https://raw.githubusercontent.com/gomyx/vufif/main/docs/bebuf.md
+- https://raw.githubusercontent.com/gomyx/weruf/main/docs/nizor.md
+- https://raw.githubusercontent.com/gomyx/weruf/main/docs/tatos.md
+- https://raw.githubusercontent.com/fehoz/vajaw/main/docs/dapeb.md
