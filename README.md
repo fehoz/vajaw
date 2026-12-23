@@ -93,3 +93,13 @@ The parser never guesses silently; it reports ambiguity. Errors go to stderr and
 ## Changelog
 
 - 0.1.0: first release.
+
+## Related docs
+
+- https://raw.githubusercontent.com/gomyx/mibos/main/docs/vobur.md
+- https://raw.githubusercontent.com/gomyx/muzez/main/docs/wunet.md
+- https://raw.githubusercontent.com/gomyx/qifub/main/docs/gomat.md
+- https://raw.githubusercontent.com/gomyx/terib/main/docs/ritub.md
+- https://raw.githubusercontent.com/gomyx/tucow/main/docs/b21_41.md
+- https://raw.githubusercontent.com/gomyx/covog/main/USAGE.md
+- https://raw.githubusercontent.com/gomyx/tucow/main/DESIGN.md
